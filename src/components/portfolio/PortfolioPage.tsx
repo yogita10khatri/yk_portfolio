@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import portraitImg from "@/assets/photo1-hd.jpg";
+import aboutPortraitImg from "@/assets/about-portrait.jpg";
 import resumeAsset from "@/assets/yogita-resume.pdf.asset.json";
 import HeroScene from "@/components/portfolio/HeroScene";
 import {
@@ -396,7 +397,7 @@ export default function PortfolioPage() {
             <div className="about-layout">
               <Reveal className="about-portrait" delay={0.06}>
                 <figure className="portrait-frame">
-                  <img src={portraitImg} alt="Portrait of Yogita Khatri" />
+                  <img src={aboutPortraitImg} alt="Portrait of Yogita Khatri" />
                   <figcaption className="portrait-caption">
                     <span className="portrait-name">Yogita Khatri</span>
                     <span className="portrait-place">Jodhpur, Rajasthan</span>
